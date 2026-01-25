@@ -24,6 +24,7 @@ pipeline {
             steps {
                 sh '''
                 source venv/bin/activate
+                pip install wheel
                 python3 setup.py bdist_wheel
                 '''
             }
